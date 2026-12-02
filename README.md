@@ -62,4 +62,4 @@ O nicho escolhido pelo grupo será **entrega de bolos**.
 | :--- | :--- |
 | **Luiz Maycleiton** | [github.com/LuizMaycleiton](https://github.com/LuizMaycleiton) |
 | **Pedro Felix** | [github.com/Pedro-Felix2808](https://github.com/Pedro-Felix2808) |
-| **Fábio Tavares** | [github.com/FabioTavaresCruz](https://github.com/FabioTavaresCruz) |
+| **Fabio Tavares** | [github.com/FabioTavaresCruz](https://github.com/FabioTavaresCruz) |

@@ -53,6 +53,7 @@ O nicho escolhido pelo grupo será **entrega de bolos**.
 | **23/11/2026** | **Links dos wireframes do sistema python (Clientes & Histórico 1)** | **LER** | [Acessar Wireframe](https://wireframe.cc/13V0cu) |
 | **23/11/2026** | **Links dos wireframes do sistema python (Clientes & Histórico 2)** | **LER** | [Acessar Wireframe](https://wireframe.cc/mcNPrA) |
 | **26/11/2026** | **Repositório do Sistema Python** | **LOPAL** | [Acessar Repositório](https://github.com/LuizMaycleiton/Sistema-python) |
+| **03/12/2026** | **Relatório infraestrutura e configuração de rede** | **ARI e SOP** | [Acessar Relatório](https://github.com/LuizMaycleiton/Projeto_Integrado-SENAI/blob/main/Relatorio_Infraestrutura_Atelier_do_Bolo%20final.pdf) |
 
 ---
 
